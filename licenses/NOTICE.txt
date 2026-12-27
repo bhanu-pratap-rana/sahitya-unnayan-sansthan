@@ -1,0 +1,8 @@
+साहित्य उन्नयन संस्थान की वेबसाइट में प्रयुक्त मुक्त सॉफ़्टवेयर और फ़ॉन्ट
+
+three.js 0.188 (MIT): THREE-LICENSE.txt
+Poly Haven HDRI (CC0 1.0): NOTICE-HDRI.txt
+Rozha One (SIL Open Font License 1.1): OFL-RozhaOne.txt
+Mukta (SIL Open Font License 1.1): OFL-Mukta.txt
+
+सदस्यों के चित्र, प्रतीक चिह्न और लेख संस्थान के हैं।

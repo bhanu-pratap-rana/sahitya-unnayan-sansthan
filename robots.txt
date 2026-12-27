@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bhanu-pratap-rana.github.io/sahitya-unnayan-sansthan/sitemap.xml

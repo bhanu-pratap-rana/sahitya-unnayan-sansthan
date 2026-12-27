@@ -1,0 +1,6 @@
+Poly Haven (https://polyhaven.com), CC0 1.0 Universal (public domain dedication)
+
+belfast_sunset_puresky.hdr
+studio_small_09.hdr
+
+Reduced, regraded and stored in assets/gl.js; used for light and reflections only.
